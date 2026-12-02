@@ -1,12 +1,12 @@
 {
-  "name": "English Life 3.0 • Curso de Inglês",
-  "short_name": "English Life",
-  "start_url": "./?v=3.0",
+  "name": "English Life 3.3 • Curso de Inglês",
+  "short_name": "English Life 3.3",
+  "start_url": "./?v=3.3",
   "display": "standalone",
   "background_color": "#09111f",
   "theme_color": "#09111f",
   "lang": "pt-BR",
-  "description": "Pacote instalável do English Life 3.0, baseado na versão completa anterior.",
+  "description": "Curso de inglês de 54 semanas com sessões de 15 minutos, prática de vocabulário, gramática, escuta, conversação e fluência.",
   "icons": [
     {
       "src": "icon-192.svg",
