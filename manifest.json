@@ -1,12 +1,12 @@
 {
-  "name": "English Life 3.3 • Curso de Inglês",
-  "short_name": "English Life 3.3",
-  "start_url": "./?v=3.3",
+  "name": "English Life 3.4 • Curso de Inglês",
+  "short_name": "English Life 3.4",
+  "start_url": "./?v=3.4",
   "display": "standalone",
   "background_color": "#09111f",
   "theme_color": "#09111f",
   "lang": "pt-BR",
-  "description": "Curso de inglês de 54 semanas com sessões de 15 minutos, prática de vocabulário, gramática, escuta, conversação e fluência.",
+  "description": "Curso de inglês com trilha Nível Zero de 4 semanas e curso principal de 54 semanas, sessões de 15 minutos e prática de vocabulário, gramática, escuta, conversação e fluência.",
   "icons": [
     {
       "src": "icon-192.svg",

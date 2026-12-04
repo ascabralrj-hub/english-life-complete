@@ -1,28 +1,28 @@
-# English Life 3.3 — Plano de estudos
+# English Life 3.4 — Plano de estudos
 
-**Duração:** 54 semanas · **Frequência:** 5 sessões por semana · **Total:** 270 sessões · **Tempo planejado:** 15 minutos por sessão (67,5 horas).
+## Trilha inicial: Nível Zero
+**Duração:** 4 semanas · 5 sessões por semana · 20 sessões · aproximadamente 15 minutos por sessão.
 
-## Estrutura de cada sessão
-- Vocabulário e recuperação ativa — 3 min (5 atividades)
-- Gramática aplicada — 3 min (4 atividades)
-- Escuta e compreensão — 3 min (3 atividades com síntese de voz)
-- Conversação contextual — 4 min (4 atividades)
-- Fluência e revisão — 2 min (1 prática oral + 1 resposta livre)
+A trilha é opcional e foi criada para quem nunca estudou inglês. As explicações são apresentadas em português, com frases-modelo curtas, tradução, áudio de síntese de voz e prática oral guiada. O conteúdo progride de cumprimentos e apresentação pessoal para frases simples, necessidades cotidianas e miniconversas.
 
-Cada sessão tem 18 atividades. A duração é uma estimativa pedagógica; o tempo real depende do ritmo do estudante e da prática oral.
+### Organização
+- Semana 1: primeiros contatos — hello, apresentação, I am, yes/no e despedidas.
+- Semana 2: pessoas e frases simples — pronomes, be, a/an e this is.
+- Semana 3: rotina e necessidades — have, like, want, expressões de cortesia e perguntas com where.
+- Semana 4: primeiras conversas — how are you, what is your name, negativas simples, pedidos de repetição e miniconversa.
 
-## Fases
-- Semanas 1–13: A1 — fundamentos e comunicação básica.
-- Semanas 14–26: A2 — comunicação cotidiana e autonomia inicial.
-- Semanas 27–39: B1 — independência, opinião, narrativas e trabalho.
-- Semanas 40–52: B2/C1 — precisão, argumentação, colaboração e fluência.
-- Semanas 53–54: C2 — nuances, idioms, ironia, registro, argumentação complexa, situações inesperadas e avaliação final.
+Cada sessão mantém 18 etapas: 5 de vocabulário, 4 de explicação gramatical, 3 de escuta, 4 de conversação guiada e 2 de fluência/revisão. O tempo de 15 minutos é planejado, não cronometrado.
 
-## Semanas C2 adicionadas
-- **53:** nuances e precisão lexical; ressalvas; argumentação; ironia e registro; reformulação.
-- **54:** conversação espontânea; respostas diplomáticas; distinções sutis; naturalidade; avaliação final.
+## Curso principal preservado
+**Duração:** 54 semanas · 5 sessões por semana · 270 sessões · 15 minutos por sessão.
 
-## Revisão e progresso
-O aplicativo conserva o armazenamento da versão 3.1 e acrescenta o registro das sessões concluídas, respostas livres e minutos planejados. O dicionário, XP, conquistas, sequência, configurações de áudio e reconhecimento de voz permanecem no mesmo armazenamento. O botão de reinicialização continua limpando o progresso do curso e preservando as configurações de áudio.
+- Semanas 1–13: A1.
+- Semanas 14–26: A2.
+- Semanas 27–39: B1.
+- Semanas 40–52: B2/C1.
+- Semanas 53–54: C2.
 
-**Nota:** as funções de síntese de voz e reconhecimento dependem do navegador, permissões e conexão. O reconhecimento de voz não é garantido em todos os aparelhos. A conversa com IA generativa em tempo real não faz parte desta versão.
+A trilha Nível Zero é adicional: não substitui, renumera ou remove nenhuma das 270 sessões do curso principal. O progresso anterior do curso, XP, dicionário, sequência e configurações de áudio permanecem no armazenamento existente. O progresso do Nível Zero é registrado separadamente.
+
+## Recursos e limitações
+A pronúncia usa a síntese de voz do navegador; a prática oral usa reconhecimento de voz quando suportado pelo navegador e aparelho. A disponibilidade depende de navegador, permissões, conexão e recursos do Android. A conversa generativa em tempo real com IA não está incluída nesta atualização.
